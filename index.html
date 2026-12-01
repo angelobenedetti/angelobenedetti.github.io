@@ -203,6 +203,38 @@
         width: min(9rem, 100%);
       }
     }
+.research-layout {
+  display: grid;
+  gap: 1.25rem;
+  align-items: start;
+}
+
+.research-layout p:first-child,
+.research-layout figure {
+  margin: 0;
+}
+
+.research-layout figure + figure {
+  margin-top: 1rem;
+}
+
+.research-layout img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.research-layout figcaption {
+  margin-top: .4rem;
+  font-size: .9rem;
+  color: var(--muted);
+}
+
+@media (min-width: 48rem) {
+  .research-layout {
+    grid-template-columns: minmax(0, 1fr) 11rem;
+  }
+}	  
   </style>
 </head>
 <body>
@@ -239,16 +271,24 @@
     <main>
       <section id="research" aria-labelledby="research-heading">
         <h2 id="research-heading">Research</h2>
-        <div class="section-content">
-          <p>
-            My research interest lies in Differential Geometry and Geometric Analysis, with a focus on submanifolds satisfying some curvature assumption, as minimal surfaces and Weingarten surfaces.
-          </p>
-        </div>
+		  <div class="section-content research-layout">
+  <div>
+    <p>
+My research interest lies in Differential Geometry and Geometric Analysis, with a focus on submanifolds satisfying some curvature assumption, as minimal surfaces and Weingarten surfaces.
+    </p>
+  </div>
+
+  <div>
+    <figure>
+      <img src="./immagine1.jpg" alt="Delaunay-type surfaces">
+    </figure>
+  </div>
+</div>
       </section>
 
       <section id="publications" aria-labelledby="publications-heading">
         <h2 id="publications-heading">Publications and Preprints</h2>
-        <div class="section-content">
+        <div class="section-content research-layout">
           <ul class="entries">
             <li>
               <strong><a href="https://doi.org/10.1112/blms.70404">Some structure theorems for Weingarten surfaces</a></strong>
@@ -263,6 +303,9 @@
               <p class="entry-detail">Preprint, 2026</p>
             </li>
           </ul>
+			<figure>
+  <img src="./IMG_9537.jpg" alt="[A foliation by exterior solutions to the minimal type Weingarten equation]">
+</figure>
         </div>
       </section>
 
